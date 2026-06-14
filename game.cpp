@@ -7,7 +7,7 @@ int main(){
     std::cout<<"Enter 1 to play \n ";
     std::cout<<"Enter 2 to exit \n " ;
     std::cin>>choice ;
-    int score ;
+    int score =0 ;  
     if(choice==2){
         return 0 ;
     }else if(choice!=1){
