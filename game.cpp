@@ -22,7 +22,8 @@ int main(){
             std::cout<<"Enter any other character to Exit\n";
             std::cin>>value;
             
-            if(value != 'R' && value != 'r' && value != 'P' && value != 'p' && 
+            if(value != 'R' && value != 'r' &&
+                 value != 'P' && value != 'p' && 
                value != 'S' && value != 's') {
                 return 0;
                 }
