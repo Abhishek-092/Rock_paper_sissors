@@ -33,9 +33,9 @@ int main(){
             int randc = (rand()%3)+1 ;
 
             switch(randc){
-                case 1 :{ if(value =='R'|| value =="r"){
+                case 1 :{ if(value =='R'|| value =='r'){
                         std::cout<<"Draw\n";
-                    }else if(value =="P" || value =="p"){
+                    }else if(value =='P' || value =='p'){
                         std::cout<<"You Lost\n";
                     }else{
                         std::cout<<"You Won\n";
@@ -44,10 +44,10 @@ int main(){
                     std::cout<<"Score :" <<score<<"\n";
                     break ;
                 }
-                case 2 :{ if(value =='R'|| value =="r"){
+                case 2 :{ if(value =='R'|| value =='r'){
                         std::cout<<"You Won\n";
                         score++;
-                    }else if(value =="P" || value =="p"){
+                    }else if(value =='P'|| value =='p'){
                         std::cout<<"Draw\n";
                     }else{
                         std::cout<<"You Lost\n" ;
@@ -55,9 +55,9 @@ int main(){
                     std::cout<<"Score :" <<score<<"\n";
                     break ;
                 }
-                case 3 :{ if(value =='R'|| value =="r"){
+                case 3 :{ if(value =='R'|| value =='r'){
                         std::cout<<"You Lost\n";
-                    }else if(value =="P" || value =="p"){
+                    }else if(value =='P' || value =='p'){
                         std::cout<<"You Won\n";
                     }else{
                         std::cout<<"Draw\n";
