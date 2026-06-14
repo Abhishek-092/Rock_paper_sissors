@@ -16,7 +16,7 @@ int main(){
     }else{
         while(1){
             srand(time(0));
-            std::string value ;
+            char value ;
             std::cout<<"Enter R for Rock\n ";
             std::cout<<"Enter P for Paper\n";
             std::cout<<"Enter S for Sissors\n";
