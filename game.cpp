@@ -14,6 +14,7 @@ int main(){
         std::cout<<"Invalid Choice\n ";
     }else{
         while(1){
+            srand(time(0));
             std::string value ;
             std::cout<<"Enter R for Rock\n ";
             std::cout<<"Enter P for Paper\n";
