@@ -3,5 +3,6 @@
 
 int main(){
     int choice ;
-    
+    std::cout<<"Menu : \n" ;
+
 }
