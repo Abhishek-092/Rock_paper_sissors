@@ -13,7 +13,17 @@ int main(){
     }else if(choice!=1){
         std::cout<<"Invalid Choice\n ";
     }else{
-        
+        while(1){
+            std::string value ;
+            std::cout<<"Enter R for Rock\n ";
+            std::cout<<"Enter P for Paper\n";
+            std::cout<<"Enter S for Sissors\n";
+            std::cout<<"Enter any other character to Exit\n";
+            
+            if(value != 'R' ||'r' || 'P' || 'p' || 'S' || 's'){
+            return 0 ;
+            }
+        }       
     }
 
 
