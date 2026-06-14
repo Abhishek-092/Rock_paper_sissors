@@ -8,5 +8,14 @@ int main(){
     std::cout<<"Enter 2 to exit \n " ;
     std::cin>>choice ;
     
+    if(choice==2){
+        return 0 ;
+    }else if(choice!=1){
+        std::cout<<"Invalid Choice\n ";
+    }else{
+        
+    }
+
+
 
 }
