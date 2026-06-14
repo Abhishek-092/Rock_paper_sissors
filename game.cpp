@@ -33,9 +33,9 @@ int main(){
                 case 1 :{ if(value =='R'|| value =="r"){
                         std::cout<<"Draw\n";
                     }else if(value =="P" || value =="p"){
-                        std:cout<<"You Lost\n";
+                        std::cout<<"You Lost\n";
                     }else{
-                        std:cout<<"You Won\n";
+                        std::cout<<"You Won\n";
                         score++ ;
                     }
                     std::cout<<"Score :" <<score<<"\n";
@@ -45,9 +45,9 @@ int main(){
                         std::cout<<"You Won\n";
                         score++;
                     }else if(value =="P" || value =="p"){
-                        std:cout<<"Draw\n";
+                        std::cout<<"Draw\n";
                     }else{
-                        std:cout<<"You Lost\n" ;
+                        std::cout<<"You Lost\n" ;
                     }
                     std::cout<<"Score :" <<score<<"\n";
                     break ;
@@ -55,9 +55,9 @@ int main(){
                 case 3 :{ if(value =='R'|| value =="r"){
                         std::cout<<"You Lost\n";
                     }else if(value =="P" || value =="p"){
-                        std:cout<<"You Won\n";
+                        std::cout<<"You Won\n";
                     }else{
-                        std:cout<<"Draw\n";
+                        std::cout<<"Draw\n";
                         score++ ;
                     }
                     std::cout<<"Score :" <<score<<"\n";
