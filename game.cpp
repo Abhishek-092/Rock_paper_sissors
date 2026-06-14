@@ -38,6 +38,8 @@ int main(){
                         std:cout<<"You Won\n";
                         score++ ;
                     }
+                    std::cout<<"Score :" <<score<<"\n";
+                    break ;
                 }
                 case 2 :{ if(value =='R'|| value =="r"){
                         std::cout<<"You Won\n";
@@ -47,6 +49,8 @@ int main(){
                     }else{
                         std:cout<<"You Lost\n" ;
                     }
+                    std::cout<<"Score :" <<score<<"\n";
+                    break ;
                 }
                 case 3 :{ if(value =='R'|| value =="r"){
                         std::cout<<"You Lost\n";
@@ -56,6 +60,8 @@ int main(){
                         std:cout<<"Draw\n";
                         score++ ;
                     }
+                    std::cout<<"Score :" <<score<<"\n";
+                    break ;
                 }
 
             }
