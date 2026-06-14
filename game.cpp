@@ -19,10 +19,18 @@ int main(){
             std::cout<<"Enter P for Paper\n";
             std::cout<<"Enter S for Sissors\n";
             std::cout<<"Enter any other character to Exit\n";
+            std::cin>>value;
             
             if(value != 'R' ||'r' || 'P' || 'p' || 'S' || 's'){
             return 0 ;
             }
+
+            int randc = (rand()%3)+1 ;
+
+            switch(randc){
+                case 1 : if 
+            }
+            
         }       
     }
 
