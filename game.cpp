@@ -14,8 +14,8 @@ int main(){
     }else if(choice!=1){
         std::cout<<"Invalid Choice\n ";
     }else{
+        srand(time(0));
         while(1){
-            srand(time(0));
             char value ;
             std::cout<<"Enter R for Rock\n ";
             std::cout<<"Enter P for Paper\n";
