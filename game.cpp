@@ -31,29 +31,29 @@ int main(){
 
             switch(randc){
                 case 1 :{ if(value =='R'|| value =="r"){
-                        std::cout<<"Draw";
+                        std::cout<<"Draw\n";
                     }else if(value =="P" || value =="p"){
-                        std:cout<<"You Lost";
+                        std:cout<<"You Lost\n";
                     }else{
-                        std:cout<<"You Won";
+                        std:cout<<"You Won\n";
                         score++ ;
                     }
                 }
                 case 2 :{ if(value =='R'|| value =="r"){
-                        std::cout<<"You Won";
+                        std::cout<<"You Won\n";
+                        score++;
                     }else if(value =="P" || value =="p"){
-                        std:cout<<"Draw";
+                        std:cout<<"Draw\n";
                     }else{
-                        std:cout<<"You Lost";
-                        score++ ;
+                        std:cout<<"You Lost\n" ;
                     }
                 }
                 case 3 :{ if(value =='R'|| value =="r"){
-                        std::cout<<"You Lost";
+                        std::cout<<"You Lost\n";
                     }else if(value =="P" || value =="p"){
-                        std:cout<<"You Won";
+                        std:cout<<"You Won\n";
                     }else{
-                        std:cout<<"Draw";
+                        std:cout<<"Draw\n";
                         score++ ;
                     }
                 }
