@@ -6,5 +6,7 @@ int main(){
     std::cout<<"Menu : \n" ;
     std::cout<<"Enter 1 to play \n ";
     std::cout<<"Enter 2 to exit \n " ;
+    std::cin>>choice ;
+    
 
 }
